@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    double sales1, sales2, sales3, sales4, sales5;
+    int sales1, sales2, sales3, sales4, sales5;
 
     cout<<"Enter today's sales for store 1: ";
     cin>>sales1;
