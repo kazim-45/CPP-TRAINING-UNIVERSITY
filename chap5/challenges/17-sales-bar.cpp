@@ -20,7 +20,7 @@ int main()
     int each2 = sales2 / 100;
     int each3 = sales3 / 100;
     int each4 = sales4 / 100;
-    double each5 = sales5 / 100;
+    int each5 = sales5 / 100;
 
     cout<<"\n=== SALES BAR CHART ===\n";
 
