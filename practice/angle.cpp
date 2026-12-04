@@ -11,7 +11,7 @@ int main()
 
     double radians = angle * (PI / 180);
 
-    cout<<"sin("<<angle<<") = "<<sin(radians)<<endl;
+    cout<<"\nsin("<<angle<<") = "<<sin(radians)<<endl;
     cout<<"cos("<<angle<<") = "<<cos(radians)<<endl;
     cout<<"tan("<<angle<<") = "<<tan(radians)<<endl;
 }
