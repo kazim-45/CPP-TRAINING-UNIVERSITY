@@ -4,7 +4,7 @@ using namespace std;
 
 int main()
 {
-    const double PI = 3.14159;
+    const double PI = 3.14159265;
     double angle;
     cout<<"Enter angle in degrees: ";
     cin>>angle;
