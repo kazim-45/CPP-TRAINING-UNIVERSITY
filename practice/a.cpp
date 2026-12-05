@@ -8,5 +8,5 @@ int main()
     for(int i = 1; i <= n; i++){
         factorial *= i;
     }
-    cout<<factorial<<endl;
+    cout<<n<<"! = "<<factorial<<endl;
 }
