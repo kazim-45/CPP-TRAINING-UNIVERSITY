@@ -3,9 +3,10 @@ using namespace std;
 
 int main()
 {
-    int n = 1;
-    while (n<100){
-        n++;
-        cout<<n<<" ";
+    int n = 10;
+    int factorial = 1;
+    for(int i = 1; i <= n; i++){
+        factorial *= i;
     }
+    cout<<factorial<<endl;
 }
