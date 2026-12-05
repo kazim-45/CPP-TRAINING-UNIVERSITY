@@ -4,6 +4,12 @@ using namespace std;
 int main()
 {
     int a = 3;
-    cout<<(a>1)<<endl;
-    cout<<a<<endl;
+    int b = 4;
+    int c = 5;
+
+    double average;
+    
+    average = (a+b+c) / 3;
+
+    cout<<average<<endl;
 }
