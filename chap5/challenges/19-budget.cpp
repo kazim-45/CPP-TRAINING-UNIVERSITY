@@ -9,6 +9,11 @@ int main()
     cout<<"Enter this month's budget: ";
     cin>>og_budget;
 
+        if (!cin) {
+        cout << "Invalid input." << endl;
+        exit(0);
+    }
+
     validate(og_budget);
 
     double total_expenses = 0;
