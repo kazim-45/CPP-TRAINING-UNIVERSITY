@@ -11,7 +11,7 @@ int main()
 
         if (!cin) {
         cout << "Invalid input." << endl;
-        exit(0);
+        return 1;
     }
 
     validate(og_budget);
