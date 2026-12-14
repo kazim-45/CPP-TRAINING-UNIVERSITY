@@ -1,11 +1,15 @@
 #include<iostream>
+#include<string>
 using namespace std;
 double calculateRetail(double, double);
 
 int main()
 {
+    string name;
     double w_cost, markup;
-    cout<<"Enter item's wholesale cost: $";
+    cout<<"Enter item name: ";
+    cin>>name;
+    cout<<"Enter its wholesale cost: $";
     cin>>w_cost;
     cout<<"Enter its markup percentage: ";
     cin>>markup;
@@ -16,7 +20,7 @@ int main()
     }
 
     double r_cost = calculateRetail(w_cost, markup);
-    cout<<"\nRetail cost = $"<<r_cost<<endl;
+    cout<<"\n"<<name<<"'s Retail cost = $"<<r_cost<<endl;
 
     return 0;
 }
