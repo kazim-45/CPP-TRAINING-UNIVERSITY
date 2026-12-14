@@ -10,6 +10,11 @@ int main()
     cout<<"Enter its markup percentage: ";
     cin>>markup;
 
+    if (w_cost < 0 || markup < 0){
+        cout<<"Error! Enter valid values."<<endl;
+        return 1;
+    }
+
     double r_cost = calculateRetail(w_cost, markup);
     cout<<"\nRetail cost = $"<<r_cost<<endl;
 
