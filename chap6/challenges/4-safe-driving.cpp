@@ -5,7 +5,7 @@ int getNumAccidents(string);
 void findLowest(int, int, int, int, int);
 int main()
 {
-    string north, south, east, west, central;
+    string north = "North", south = "South", east = "East", west = "West", central = "Central";
     int n = getNumAccidents(north);
     int s = getNumAccidents(south);
     int e = getNumAccidents(east);
