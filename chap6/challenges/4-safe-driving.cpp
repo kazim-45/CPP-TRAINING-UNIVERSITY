@@ -17,12 +17,12 @@ int main()
     return 0;
 }
 
-int getNumAccidents(string a){
+int getNumAccidents(string abc){
     int num;
-    cout<<"Enter no. of accidents in "<<a<<": ";
+    cout<<"Enter no. of accidents in "<<abc<<": ";
     cin>>num;
     while (num < 0){
-        cout<<"Enter valid no. of accidents in "<<a<<": ";
+        cout<<"Enter valid no. of accidents in "<<abc<<": ";
         cin>>num;
     }
     return num;
