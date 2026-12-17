@@ -9,7 +9,7 @@ int main()
     cin>>time;
 
     double distance = fallingDistance(time);
-    cout<<"Distance the object has fallen: "<<distance<<"m"<<endl;
+    cout<<"\nDistance the object has fallen: "<<distance<<"m"<<endl;
 
     return 0;
 }
