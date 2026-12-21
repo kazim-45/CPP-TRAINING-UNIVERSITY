@@ -9,6 +9,14 @@ int main()
     cout<<"Enter velocity of the object (m/s): ";
     cin>>velocity;
 
+    while(mass <= 0 || velocity <= 0){
+        cout<<"\nInvalid entries. Try again."<<endl;
+        cout<<"Enter mass of the object (kg): ";
+        cin>>mass;
+        cout<<"Enter velocity of the object (m/s): ";
+        cin>>velocity;
+    }
+
     double KE = kineticEnergy(mass, velocity);
 
     cout<<"\nKinetic Energy of the object = "<<KE<<"J"<<endl;
